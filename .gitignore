@@ -1,0 +1,36 @@
+Virtual Environment
+
+venv/ .env
+
+Python Cache
+
+pycache/ .pyc .pyo *.pyd
+
+macOS
+
+.DS_Store
+
+Logs
+
+*.log
+
+IDE / VS Code
+
+.vscode/ .idea/
+
+Output Files
+
+output.html
+
+Build / Distribution
+
+build/ dist/ *.egg-info/
+
+Test / Coverage
+
+.coverage htmlcov/
+
+Temporary Files
+
+.tmp .swp
+.env
