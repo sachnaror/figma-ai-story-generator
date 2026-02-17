@@ -42,13 +42,6 @@ This project introduces a minimal yet powerful pipeline that:
 
 ------------------------------------------------------------------------
 
-<!-- ## 📥 Video Explainer
-
-`<a href="https://youtu.be/LonMaPdc2R4" target="_blank">`{=html} `<img
-    src="https://img.youtube.com/vi/LonMaPdc2R4/maxresdefault.jpg"
-    alt="Figma AI Story Generator – Video Explainer"
-    width="600"
-  />`{=html} `</a>`{=html}
 
 ------------------------------------------------------------------------ -->
 
@@ -62,7 +55,7 @@ From `.env`:
 
 Example:
 
-    FIGMA_FILE_URL=https://www.figma.com/design/XXXXXX/Project?node-id=1194-1746
+    FIGMA_FILE_URL=https://www.figma.com/design/XXXXXX/Project?node-id=114-146
 
 Only that specific screen is fetched --- not the full file.
 
@@ -149,23 +142,20 @@ your browser.
     .DS_Store
     output.html
 
-------------------------------------------------------------------------
+
+---
 
 ## 📩 Contact
 
-  Name               Details
-  ------------------ -------------------------------
-  **👨‍💻 Developer**   Sachin Arora
-  **📧 Email**       sachnaror@gmail.com
-  **📍 Location**    Noida, India
-  **📂 GitHub**      https://github.com/sachinaror
-  **🌐 Website**     https://about.me/sachin-arora
-  **📱 Phone**       +91 9560330483
+| Name | Details |
+|-----|--------|
+| **👨‍💻 Developer** | Sachin Arora |
+| **📧 Email** | sachnaror@gmail.com |
+| **📍 Location** | Noida, India |
+| **📂 GitHub** | https://github.com/sachinaror |
+| **🌐 Website** | https://about.me/sachin-arora |
+| **📱 Phone** | +91 9560330483 |
 
 Happy coding! 🎯🔥
 
-------------------------------------------------------------------------
-
-## End Result
-
-`<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/65b05734-faaa-4ee4-a10a-b5de17822fe1" />`{=html}
+---
