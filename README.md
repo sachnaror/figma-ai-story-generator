@@ -1,4 +1,5 @@
-# 📐 Figma AI Story Generator
+# 📐 Figma to Jira Story Generator
+
 
 ### Turn Figma Screens into Structured Product Stories Automatically
 
